@@ -2,8 +2,6 @@ VPS Control Panel
 
 React ve Node.js kullanılarak geliştirilmiş, Linux sunucuları için modern ve responsive yönetim paneli.
 
-![Ekran Görüntüsü](https://via.placeholder.com/800x400?text=Panel+Screenshot)
-
 ## 🌟 Özellikler
 
 * **Canlı İzleme:** CPU, RAM, Disk ve Ağ kullanımını anlık görüntüleme.
